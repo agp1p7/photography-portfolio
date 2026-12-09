@@ -18,14 +18,14 @@ const config: Config = {
       },
       fontFamily: {
         serif: [
-          "var(--font-cormorant)",
+          "'Cormorant Garamond'",
           "'Noto Serif TC'",
           "'PingFang TC'",
           "Georgia",
           "serif",
         ],
         sans: [
-          "var(--font-jakarta)",
+          "'Plus Jakarta Sans'",
           "'Noto Sans TC'",
           "'PingFang TC'",
           "'Microsoft JhengHei'",

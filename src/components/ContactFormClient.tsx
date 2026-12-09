@@ -220,7 +220,7 @@ export function ContactFormClient() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+          <div className="space-y-6">
             <div className="space-y-2">
               <label
                 htmlFor="contact-type"
@@ -232,7 +232,7 @@ export function ContactFormClient() {
                 id="contact-type"
                 value={shootType}
                 onChange={(e) => setShootType(e.target.value)}
-                className="w-full border-b border-hairline bg-transparent py-2.5 text-sm text-ink focus:border-ink focus:outline-none transition-colors"
+                className="w-full border-b border-hairline bg-transparent py-2.5 pr-6 text-sm text-ink focus:border-ink focus:outline-none transition-colors"
               >
                 {siteConfig.contact.shootTypes.map((type) => (
                   <option key={type} value={type} className="bg-paper text-ink">
@@ -299,17 +299,18 @@ export function ContactFormClient() {
               ) : (
                 <>
                   <p className="font-medium">
-                    表單測試模式成功（尚未設定 Resend API Key）。
+                    已為您整理好詢價信件內容！
                   </p>
                   <p className="text-ink-muted">
-                    系統已驗證表單格式並在伺服器端記錄這次試送內容；正式上線填入{" "}
-                    <code className="text-ink">RESEND_API_KEY</code> 後即可自動寄信。
+                    請點擊下方按鈕開啟郵件軟體寄送至{" "}
+                    <span className="text-ink">{siteConfig.email}</span>
+                    ，或直接私訊 Instagram（{siteConfig.instagramHandle}）。
                   </p>
                   <a
                     href={submitState.mailtoHref}
                     className="inline-block underline underline-offset-4 text-ink hover:text-accent"
                   >
-                    點此改用預設郵件軟體直接開啟這封詢價信 →
+                    開啟郵件軟體寄出這封詢價信 →
                   </a>
                 </>
               )}

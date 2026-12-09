@@ -80,7 +80,7 @@ function ProjectSpread({
           hoverZoom
         />
         <div className="mt-4 flex flex-col gap-2 border-b border-hairline/70 pb-4 sm:flex-row sm:items-baseline sm:justify-between">
-          <div className="flex items-baseline gap-4">
+          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <span className="text-[11px] tracking-[0.22em] text-ink-muted">
               {num}
             </span>
@@ -88,7 +88,7 @@ function ProjectSpread({
               {project.title}
             </h2>
             {project.subtitle && (
-              <span className="hidden sm:inline text-xs uppercase tracking-[0.16em] text-ink-muted">
+              <span className="w-full sm:w-auto text-xs uppercase tracking-[0.16em] text-ink-muted">
                 {project.subtitle}
               </span>
             )}
@@ -114,7 +114,7 @@ export default function HomePage() {
           <p className="text-[11px] uppercase tracking-[0.28em] text-ink-muted">
             {siteConfig.heroKicker}
           </p>
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-[52px] font-normal leading-[1.55] tracking-[0.02em] text-ink">
+          <h1 className="font-serif text-3xl/[1.55] sm:text-4xl/[1.5] md:text-[52px]/[1.45] font-normal tracking-[0.02em] text-ink">
             {siteConfig.heroHeadline}
           </h1>
           <p className="max-w-xl text-sm md:text-base leading-relaxed text-ink-muted">

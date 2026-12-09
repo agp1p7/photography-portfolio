@@ -39,7 +39,7 @@ export default function AboutPage() {
             <p className="text-[11px] uppercase tracking-[0.26em] text-ink-muted">
               {siteConfig.about.eyebrow}
             </p>
-            <h1 className="font-serif text-3xl md:text-4xl font-normal leading-[1.5] tracking-[0.03em] text-ink">
+            <h1 className="font-serif text-3xl/[1.5] md:text-4xl/[1.48] font-normal tracking-[0.03em] text-ink">
               {siteConfig.about.headline}
             </h1>
           </header>
