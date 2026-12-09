@@ -40,6 +40,7 @@ export const siteConfig = {
     headline: "合作與檔期洽詢",
     intro:
       "無論是活動現場紀錄、個人與品牌人像，或單純想聊聊影像創作，都歡迎透過右側表單、來信或 Instagram 聯繫，通常會於 24 小時內回覆。",
+    web3formsAccessKey: "bc07e46a-a7bb-4d0b-87de-5159d27e5b7d",
     shootTypes: [
       "活動紀錄 Event Documentary",
       "人像寫真 Portrait Session",

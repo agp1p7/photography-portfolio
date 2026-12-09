@@ -43,7 +43,7 @@ export function ContactFormClient() {
     return `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
   };
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
     const trimmedName = name.trim();
@@ -67,11 +67,70 @@ export function ContactFormClient() {
     }
 
     const mailtoHref = buildMailtoHref();
-    setSubmitState({
-      status: "success",
-      mode: "demo",
-      mailtoHref,
-    });
+    const accessKey = siteConfig.contact.web3formsAccessKey;
+
+    if (!accessKey) {
+      setSubmitState({
+        status: "success",
+        mode: "demo",
+        mailtoHref,
+      });
+      return;
+    }
+
+    setSubmitState({ status: "submitting" });
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `[攝影合作洽詢] ${shootType} — ${trimmedName}`,
+          from_name: "HAMILTON Portfolio Inquiry",
+          name: trimmedName,
+          email: trimmedEmail,
+          replyto: trimmedEmail,
+          拍攝類型: shootType,
+          預計日期: shootDate.trim() || "尚未確定",
+          需求說明: trimmedMessage,
+          botcheck: "",
+        }),
+      });
+
+      const data = (await response.json()) as {
+        success?: boolean;
+        message?: string;
+      };
+
+      if (!response.ok || !data.success) {
+        setSubmitState({
+          status: "error",
+          message:
+            data.message ||
+            "送出失敗，請稍後再試或直接來信至 agp1p7@gmail.com。",
+        });
+        return;
+      }
+
+      setSubmitState({
+        status: "success",
+        mode: "sent",
+        mailtoHref,
+      });
+      setName("");
+      setEmail("");
+      setShootDate("");
+      setMessage("");
+    } catch {
+      setSubmitState({
+        status: "error",
+        message: "網路連線異常，請稍後再試或直接來信聯繫。",
+      });
+    }
   };
 
   return (
