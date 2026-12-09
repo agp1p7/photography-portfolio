@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:39:10.882Z",
+  "generatedAt": "2026-12-09T05:30:43.204Z",
   "aboutPortrait": {
     "id": "about-portrait",
     "src": "/gallery/about/photographer.webp",
@@ -220,107 +220,6 @@
           "projectTitle": "政大國際交流紀實"
         }
       ]
-    },
-    {
-      "slug": "tamsui-harbor-dusk",
-      "title": "河岸暮色與漁港",
-      "subtitle": "Tamsui Harbor & Dusk",
-      "category": "street",
-      "year": "2024",
-      "featuredOnHome": true,
-      "order": 3,
-      "homeLayout": "editorial-right",
-      "cover": {
-        "id": "tamsui-harbor-dusk--01",
-        "src": "/gallery/projects/tamsui-harbor-dusk/01.webp",
-        "width": 2200,
-        "height": 1469,
-        "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJYwDA7f/gOw/pO5Yj0cnDAAD+8NSD8pqRxvaVd9iUrPQqh9wpXLGb5vwGJ+pmlNI6k+EaGfEf/3oKA99q+ux14hVU/r96HncbHYjHKBtPGHpA2WAqhf6+7aMYLL3AAAA=",
-        "aspectRatio": 1.4976,
-        "category": "street",
-        "projectSlug": "tamsui-harbor-dusk",
-        "projectTitle": "河岸暮色與漁港"
-      },
-      "images": [
-        {
-          "id": "tamsui-harbor-dusk--01",
-          "src": "/gallery/projects/tamsui-harbor-dusk/01.webp",
-          "width": 2200,
-          "height": 1469,
-          "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJYwDA7f/gOw/pO5Yj0cnDAAD+8NSD8pqRxvaVd9iUrPQqh9wpXLGb5vwGJ+pmlNI6k+EaGfEf/3oKA99q+ux14hVU/r96HncbHYjHKBtPGHpA2WAqhf6+7aMYLL3AAAA=",
-          "aspectRatio": 1.4976,
-          "category": "street",
-          "projectSlug": "tamsui-harbor-dusk",
-          "projectTitle": "河岸暮色與漁港"
-        },
-        {
-          "id": "tamsui-harbor-dusk--02",
-          "src": "/gallery/projects/tamsui-harbor-dusk/02.webp",
-          "width": 1469,
-          "height": 2200,
-          "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoNABQAPt1apkyopSOiMAgBEBuJYwCdIHACatW9GI2LLWAA+de/+Z90Hh4/HUBFxVuQ0upR5+QwS0TV9+HAjatoZHg1e8t6qmgAAA==",
-          "aspectRatio": 0.6677,
-          "category": "street",
-          "projectSlug": "tamsui-harbor-dusk",
-          "projectTitle": "河岸暮色與漁港"
-        }
-      ]
-    },
-    {
-      "slug": "sunlight-portraits",
-      "title": "日常肖像與自然光",
-      "subtitle": "Natural Light Portraits",
-      "category": "portraits",
-      "year": "2026",
-      "featuredOnHome": true,
-      "order": 4,
-      "homeLayout": "compact",
-      "cover": {
-        "id": "sunlight-portraits--01",
-        "src": "/gallery/projects/sunlight-portraits/01.webp",
-        "width": 1469,
-        "height": 2200,
-        "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoNABQAPt1cpkyopSOiMAgBEBuJQBYdg3TkszFCy+ngAP7D+UEA+W4UbRqSreNTQnS3fPqe2KV4upl9otP1Mq/k6zcmYWScmRzuJfmvqyoYurFeny7Lae7uWonDdVSUPqxrUP4GvhJUBtjdI4BQcy3r7URymMAA",
-        "aspectRatio": 0.6677,
-        "category": "portraits",
-        "projectSlug": "sunlight-portraits",
-        "projectTitle": "日常肖像與自然光"
-      },
-      "images": [
-        {
-          "id": "sunlight-portraits--01",
-          "src": "/gallery/projects/sunlight-portraits/01.webp",
-          "width": 1469,
-          "height": 2200,
-          "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoNABQAPt1cpkyopSOiMAgBEBuJQBYdg3TkszFCy+ngAP7D+UEA+W4UbRqSreNTQnS3fPqe2KV4upl9otP1Mq/k6zcmYWScmRzuJfmvqyoYurFeny7Lae7uWonDdVSUPqxrUP4GvhJUBtjdI4BQcy3r7URymMAA",
-          "aspectRatio": 0.6677,
-          "category": "portraits",
-          "projectSlug": "sunlight-portraits",
-          "projectTitle": "日常肖像與自然光"
-        },
-        {
-          "id": "sunlight-portraits--02",
-          "src": "/gallery/projects/sunlight-portraits/02.webp",
-          "width": 2200,
-          "height": 2200,
-          "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAADwBACdASoUABQAPt1mq1EopSOiqAgBEBuJYgDLLYv0aDEh0yzSkhrvThcd4F/bOsQA/sGurXWJ6uJiK1FlcyVOuBw2JAOlFkDdt7boz42UTZSCkD1AeBB5YMsFu1QdWltLo51JyUjMbadkCUrfACJJTrFJytkyKk+wGayI3RXye/mdGNMDokyYvSeeWEdqHoyuCLjp2srzgt8y2ZG08u4dsbgl+67ohJqsPy+yPUeJRuGcg74qRqAA",
-          "aspectRatio": 1,
-          "category": "portraits",
-          "projectSlug": "sunlight-portraits",
-          "projectTitle": "日常肖像與自然光"
-        },
-        {
-          "id": "sunlight-portraits--03",
-          "src": "/gallery/projects/sunlight-portraits/03.webp",
-          "width": 1467,
-          "height": 2200,
-          "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoNABQAPt1ep00opSOiMAgBEBuJZQC7ABtvm54tjMECnAAA/up9XjC0p5MnEGuBK2h+/DfSczumRqo90fptXwcDM9o3lZ6gVInsu3TQCGy93vUop2i3uklLmwOPdwG3Mbg9rS7fAW6wli7bBgaCKKmZvMAAAA==",
-          "aspectRatio": 0.6668,
-          "category": "portraits",
-          "projectSlug": "sunlight-portraits",
-          "projectTitle": "日常肖像與自然光"
-        }
-      ]
     }
   ],
   "archive": [
@@ -407,50 +306,6 @@
       "category": "events",
       "projectSlug": "nccu-international-forum",
       "projectTitle": "政大國際交流紀實"
-    },
-    {
-      "id": "tamsui-harbor-dusk--01",
-      "src": "/gallery/projects/tamsui-harbor-dusk/01.webp",
-      "width": 2200,
-      "height": 1469,
-      "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJYwDA7f/gOw/pO5Yj0cnDAAD+8NSD8pqRxvaVd9iUrPQqh9wpXLGb5vwGJ+pmlNI6k+EaGfEf/3oKA99q+ux14hVU/r96HncbHYjHKBtPGHpA2WAqhf6+7aMYLL3AAAA=",
-      "aspectRatio": 1.4976,
-      "category": "street",
-      "projectSlug": "tamsui-harbor-dusk",
-      "projectTitle": "河岸暮色與漁港"
-    },
-    {
-      "id": "tamsui-harbor-dusk--02",
-      "src": "/gallery/projects/tamsui-harbor-dusk/02.webp",
-      "width": 1469,
-      "height": 2200,
-      "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoNABQAPt1apkyopSOiMAgBEBuJYwCdIHACatW9GI2LLWAA+de/+Z90Hh4/HUBFxVuQ0upR5+QwS0TV9+HAjatoZHg1e8t6qmgAAA==",
-      "aspectRatio": 0.6677,
-      "category": "street",
-      "projectSlug": "tamsui-harbor-dusk",
-      "projectTitle": "河岸暮色與漁港"
-    },
-    {
-      "id": "sunlight-portraits--01",
-      "src": "/gallery/projects/sunlight-portraits/01.webp",
-      "width": 1469,
-      "height": 2200,
-      "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoNABQAPt1cpkyopSOiMAgBEBuJQBYdg3TkszFCy+ngAP7D+UEA+W4UbRqSreNTQnS3fPqe2KV4upl9otP1Mq/k6zcmYWScmRzuJfmvqyoYurFeny7Lae7uWonDdVSUPqxrUP4GvhJUBtjdI4BQcy3r7URymMAA",
-      "aspectRatio": 0.6677,
-      "category": "portraits",
-      "projectSlug": "sunlight-portraits",
-      "projectTitle": "日常肖像與自然光"
-    },
-    {
-      "id": "sunlight-portraits--03",
-      "src": "/gallery/projects/sunlight-portraits/03.webp",
-      "width": 1467,
-      "height": 2200,
-      "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoNABQAPt1ep00opSOiMAgBEBuJZQC7ABtvm54tjMECnAAA/up9XjC0p5MnEGuBK2h+/DfSczumRqo90fptXwcDM9o3lZ6gVInsu3TQCGy93vUop2i3uklLmwOPdwG3Mbg9rS7fAW6wli7bBgaCKKmZvMAAAA==",
-      "aspectRatio": 0.6668,
-      "category": "portraits",
-      "projectSlug": "sunlight-portraits",
-      "projectTitle": "日常肖像與自然光"
     }
   ]
 }
