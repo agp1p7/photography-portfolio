@@ -1,0 +1,21 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Raw high-res source photos (keep local; optimized WebPs in /public/gallery are committed for GitHub Pages)
+/content/
+
+# Environment variables
+.env
+.env*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts

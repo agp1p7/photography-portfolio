@@ -1,0 +1,456 @@
+{
+  "generatedAt": "2026-12-06T05:39:10.882Z",
+  "aboutPortrait": {
+    "id": "about-portrait",
+    "src": "/gallery/about/photographer.webp",
+    "width": 1024,
+    "height": 1024,
+    "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBQCdASoUABQAPt1orFEopaQiqAgBEBuJaQAFEB7kx8RIThbTef37NJKaklxvBDZwAP7noGtUdZzf+2XvE4Ge5KXA/OQEuc4kKnuF1ZsbXPZeUAbMztfNEnRP/ZyfPnC0yGtXaNJykGZ94hIdaPDhngSSG0dsxhMZs1LHXOZ8m7fsG2QEm2HGN8T7AOzCUZRfKgdQ75MrplW/8cMiG+RFrDAAAA==",
+    "aspectRatio": 1,
+    "category": "portraits"
+  },
+  "projects": [
+    {
+      "slug": "barbershop-documentary",
+      "title": "理髮廳的午後",
+      "subtitle": "Barbershop Documentary Portrait",
+      "category": "portraits",
+      "year": "2026",
+      "featuredOnHome": true,
+      "order": 1,
+      "homeLayout": "wide",
+      "cover": {
+        "id": "barbershop-documentary--05",
+        "src": "/gallery/projects/barbershop-documentary/05.webp",
+        "width": 2200,
+        "height": 1467,
+        "blurDataURL": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJQAqIW4J3KQCDHQ3PSkQy2Rv+eADiMqBpNBovJmRZt5SE4J9NbrCfDQAHHJ24HORsRg0+shdcLBXuhe5xx9FuCxgkElHaF8H936n2nwM1Q1mvSF+ROU2lVxKW4qItX29Z0wvvaje8wbVTv8dl+OH165vrCQ7AAAA=",
+        "aspectRatio": 1.4997,
+        "category": "portraits",
+        "projectSlug": "barbershop-documentary",
+        "projectTitle": "理髮廳的午後"
+      },
+      "images": [
+        {
+          "id": "barbershop-documentary--01",
+          "src": "/gallery/projects/barbershop-documentary/01.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACdMoMlj0ZZlKgB/IMZ+KPQS+gAzi9/4ums6895zMvWt1DIybS0061tiP8Qv4FtDxmbmxx+VNyOSdu4KOawEVCKx0jzH3y95UYVDhROJouh/3H7U3ul5ab068Hko48ORHr8k9EUqUb5PgZdWdfdSi3RPbBpYVidFumPIsu8JVtYYtegAA==",
+          "aspectRatio": 1.4997,
+          "category": "portraits",
+          "projectSlug": "barbershop-documentary",
+          "projectTitle": "理髮廳的午後"
+        },
+        {
+          "id": "barbershop-documentary--02",
+          "src": "/gallery/projects/barbershop-documentary/02.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACdMoMlj0c0/RboaxUfxnugAOIoeLmjzPjbrblSlSWRciJr1fKQf+kr9Ht7n6mQMTOOnDR5hCHNNH+s3pyA0i+7/7ndBXckQUZ2ueh8ih9VHXBt4AAVTDd5n6D3jfj0mvn+yZued86W45eyG0vzycTQ6WzQwDOHuiUZDNHY6JQJtSx3rNEtS5h45VszlAAAAA==",
+          "aspectRatio": 1.4997,
+          "category": "portraits",
+          "projectSlug": "barbershop-documentary",
+          "projectTitle": "理髮廳的午後"
+        },
+        {
+          "id": "barbershop-documentary--03",
+          "src": "/gallery/projects/barbershop-documentary/03.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoUAA0APt1apkyopSOiMAgBEBuJaACdMoArQDmFFU9X9Pcetv//KgDAAPffSSGH8l49eojc6hWqszMkkFCeNJMqLljYE9ceongBmMiVIUeVRMspj2PLnx6IH7AKyiKH6mf11QxkjM7dNc+T3TPaClRT/mmhtOadAFg//Pn8tFpXPIRgWDD4RQo6cMjl94u0Lfv81/jFCsq28qC/rEzW+vAA",
+          "aspectRatio": 1.4997,
+          "category": "portraits",
+          "projectSlug": "barbershop-documentary",
+          "projectTitle": "理髮廳的午後"
+        },
+        {
+          "id": "barbershop-documentary--04",
+          "src": "/gallery/projects/barbershop-documentary/04.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwBACdASoUAA0APt1apkyopSOiMAgBEBuJagCdMoLT/AABT1i3fQfE4ETOgDygAM3w71hhlFB1qnlcXXBZMmoR+T4VjqESLo9xk65XRqcaa3NFW11mvtKd7f/lo3JSJgx6D174OIsbQuBr0bTDU82Q1iYC0XcXz99Rzqyf+VUi+N7E7WYp21kGJpOQsOKNdtAkUA729CiPjsCKhAAAAA==",
+          "aspectRatio": 1.4997,
+          "category": "portraits",
+          "projectSlug": "barbershop-documentary",
+          "projectTitle": "理髮廳的午後"
+        },
+        {
+          "id": "barbershop-documentary--05",
+          "src": "/gallery/projects/barbershop-documentary/05.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJQAqIW4J3KQCDHQ3PSkQy2Rv+eADiMqBpNBovJmRZt5SE4J9NbrCfDQAHHJ24HORsRg0+shdcLBXuhe5xx9FuCxgkElHaF8H936n2nwM1Q1mvSF+ROU2lVxKW4qItX29Z0wvvaje8wbVTv8dl+OH165vrCQ7AAAA=",
+          "aspectRatio": 1.4997,
+          "category": "portraits",
+          "projectSlug": "barbershop-documentary",
+          "projectTitle": "理髮廳的午後"
+        }
+      ]
+    },
+    {
+      "slug": "nccu-international-forum",
+      "title": "政大國際交流紀實",
+      "subtitle": "NCCU International Forum",
+      "category": "events",
+      "year": "2026",
+      "featuredOnHome": true,
+      "order": 2,
+      "homeLayout": "editorial-left",
+      "cover": {
+        "id": "nccu-international-forum--01",
+        "src": "/gallery/projects/nccu-international-forum/01.webp",
+        "width": 2200,
+        "height": 1467,
+        "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJZQCsAYxOrPdnYiAb/+I6DNAAAP7ICI6owykySJAwAFmi1VyqkADi7gFtNTySailMekZ58Vo2ANA+JZknhxfFQovT3GTTySUgtpYUuVRJ5WZv7AbUdm5j63wFDmZQ/BNWCVCCKKstTJ+hUAebcBkFOkCgAA==",
+        "aspectRatio": 1.4997,
+        "category": "events",
+        "projectSlug": "nccu-international-forum",
+        "projectTitle": "政大國際交流紀實"
+      },
+      "images": [
+        {
+          "id": "nccu-international-forum--01",
+          "src": "/gallery/projects/nccu-international-forum/01.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJZQCsAYxOrPdnYiAb/+I6DNAAAP7ICI6owykySJAwAFmi1VyqkADi7gFtNTySailMekZ58Vo2ANA+JZknhxfFQovT3GTTySUgtpYUuVRJ5WZv7AbUdm5j63wFDmZQ/BNWCVCCKKstTJ+hUAebcBkFOkCgAA==",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--02",
+          "src": "/gallery/projects/nccu-international-forum/02.webp",
+          "width": 2200,
+          "height": 1466,
+          "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJQBYdhER+EJVBB+t/RaoQAP7tqsQn3+tS/JlYDs1rxe+9rkZ/DupnNXkZ9xF1q79LHw0YU7xW82k3SNykpTfwVLDC+lZ1PdpzwSCaj6o1dYoWbFnL/+jK/DrEZQAA",
+          "aspectRatio": 1.5007,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--03",
+          "src": "/gallery/projects/nccu-international-forum/03.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQAwCdASoUAA0APt1apkyopSOiMAgBEBuJYwAANirk+Q/G/T+EAP7FfzoU4p66HH9PeAw3lwg38PEQVj7yI3UwnbunTVKlcsTdvX4B8SNo8QCwtmX/9TL+rGjdxgMfJ/RTEEruluQz3ODBDSr3fjGV0I5Zmfjc/OqAAA==",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--04",
+          "src": "/gallery/projects/nccu-international-forum/04.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJZwDE2B6UNobYqBDMMD9eQAD9/p6mNXPCYMNNsPOMSp1pThnQ+Oh8AYjc6HNJ1KBBDTXcgKi4k+FLwyfD/EL3SY0b8tJ/uuiAKNswAAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--05",
+          "src": "/gallery/projects/nccu-international-forum/05.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBkTA73sU8ayKtsGpO+GAAD+lDdCLbusAqgXdLyvk7ncpUoZh4YodYctplPmwVv4adSqdokxGRLdm9Wc8rEc34YkBJkc/hHyo6g/4B5W8Z9AAAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--06",
+          "src": "/gallery/projects/nccu-international-forum/06.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJQBibAkEA8zKIeXdEwAD+3r6a+q+8Z9tyB2dkgJfE4lGlAhRq+P0uuorhfXJXT1zGuWNXypfYsJWyYipqbNZZGGPmqFO3rlOMr3ZSXDhgO/KZ6Wi34C+q/PyDeu8borglAAAA",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--07",
+          "src": "/gallery/projects/nccu-international-forum/07.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoUAA0APt1apkyopSOiMAgBEBuJZQDCgYxO1bVHq7HZHBdFLgAA/N2as9cl+F6zu1JeJGoK+kC25Qbw9XAvps0uu8Hw6rrGJ593xku749ieCC02ubSA2RNG7/QDf+e9qWd4sgyW6zXfUVdn5bRb8+86n5UlR/WJsSyF+K2AAAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--08",
+          "src": "/gallery/projects/nccu-international-forum/08.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoUAA0APt1apkyopSOiMAgBEBuJYgCsOUAKkYYGyQmlE7qM+wAA/rHwDr9V5Hxc5yKwKbWnxf+ySc7ArqenA0O0cBpqHjpPahOyN1j1mRLnX2timYNMJXcqXuOe6g1LvDOgSNQhxZUJLD7ftf/q5TlP7mKi8TzsH/dX04WCtBvYAA==",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--09",
+          "src": "/gallery/projects/nccu-international-forum/09.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwAwCdASoUAA0APt1apkyopSOiMAgBEBuJbACxC8ABw3+kqJM7i7YAAP7Xhx4sm1ehXHpvoA3XRCl+sow8n33R1u/ICX9s+aCT1qWaVAYmWYli/vR1/x7Xrxe43fGVtDUS0vw2Izm/ZaH5+Z2rNb2yPW+dT4a4eU8BCAZ+rvPb8Fs7lNc6/IX4PH45SYI3rdyH83khHXlCDZvbX4G4TMqWmkKPUBweCK8yMAAA",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        },
+        {
+          "id": "nccu-international-forum--10",
+          "src": "/gallery/projects/nccu-international-forum/10.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJZQCdIIjDCIwaxkHFNXsUxq4NQAD2nAd/z7gx/KoQca1r/pakZXUgBaTCKfVvX4TWg57Js0DqIVe2POXEG+6RTOKSx+EsplCBov7ifOh8LwkaZEkNWhzKT28PYpuoCJyiOU0NQO75exhMWsVrREpbXrTXX1rLm48wAA==",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-international-forum",
+          "projectTitle": "政大國際交流紀實"
+        }
+      ]
+    },
+    {
+      "slug": "tamsui-harbor-dusk",
+      "title": "河岸暮色與漁港",
+      "subtitle": "Tamsui Harbor & Dusk",
+      "category": "street",
+      "year": "2024",
+      "featuredOnHome": true,
+      "order": 3,
+      "homeLayout": "editorial-right",
+      "cover": {
+        "id": "tamsui-harbor-dusk--01",
+        "src": "/gallery/projects/tamsui-harbor-dusk/01.webp",
+        "width": 2200,
+        "height": 1469,
+        "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJYwDA7f/gOw/pO5Yj0cnDAAD+8NSD8pqRxvaVd9iUrPQqh9wpXLGb5vwGJ+pmlNI6k+EaGfEf/3oKA99q+ux14hVU/r96HncbHYjHKBtPGHpA2WAqhf6+7aMYLL3AAAA=",
+        "aspectRatio": 1.4976,
+        "category": "street",
+        "projectSlug": "tamsui-harbor-dusk",
+        "projectTitle": "河岸暮色與漁港"
+      },
+      "images": [
+        {
+          "id": "tamsui-harbor-dusk--01",
+          "src": "/gallery/projects/tamsui-harbor-dusk/01.webp",
+          "width": 2200,
+          "height": 1469,
+          "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJYwDA7f/gOw/pO5Yj0cnDAAD+8NSD8pqRxvaVd9iUrPQqh9wpXLGb5vwGJ+pmlNI6k+EaGfEf/3oKA99q+ux14hVU/r96HncbHYjHKBtPGHpA2WAqhf6+7aMYLL3AAAA=",
+          "aspectRatio": 1.4976,
+          "category": "street",
+          "projectSlug": "tamsui-harbor-dusk",
+          "projectTitle": "河岸暮色與漁港"
+        },
+        {
+          "id": "tamsui-harbor-dusk--02",
+          "src": "/gallery/projects/tamsui-harbor-dusk/02.webp",
+          "width": 1469,
+          "height": 2200,
+          "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoNABQAPt1apkyopSOiMAgBEBuJYwCdIHACatW9GI2LLWAA+de/+Z90Hh4/HUBFxVuQ0upR5+QwS0TV9+HAjatoZHg1e8t6qmgAAA==",
+          "aspectRatio": 0.6677,
+          "category": "street",
+          "projectSlug": "tamsui-harbor-dusk",
+          "projectTitle": "河岸暮色與漁港"
+        }
+      ]
+    },
+    {
+      "slug": "sunlight-portraits",
+      "title": "日常肖像與自然光",
+      "subtitle": "Natural Light Portraits",
+      "category": "portraits",
+      "year": "2026",
+      "featuredOnHome": true,
+      "order": 4,
+      "homeLayout": "compact",
+      "cover": {
+        "id": "sunlight-portraits--01",
+        "src": "/gallery/projects/sunlight-portraits/01.webp",
+        "width": 1469,
+        "height": 2200,
+        "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoNABQAPt1cpkyopSOiMAgBEBuJQBYdg3TkszFCy+ngAP7D+UEA+W4UbRqSreNTQnS3fPqe2KV4upl9otP1Mq/k6zcmYWScmRzuJfmvqyoYurFeny7Lae7uWonDdVSUPqxrUP4GvhJUBtjdI4BQcy3r7URymMAA",
+        "aspectRatio": 0.6677,
+        "category": "portraits",
+        "projectSlug": "sunlight-portraits",
+        "projectTitle": "日常肖像與自然光"
+      },
+      "images": [
+        {
+          "id": "sunlight-portraits--01",
+          "src": "/gallery/projects/sunlight-portraits/01.webp",
+          "width": 1469,
+          "height": 2200,
+          "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoNABQAPt1cpkyopSOiMAgBEBuJQBYdg3TkszFCy+ngAP7D+UEA+W4UbRqSreNTQnS3fPqe2KV4upl9otP1Mq/k6zcmYWScmRzuJfmvqyoYurFeny7Lae7uWonDdVSUPqxrUP4GvhJUBtjdI4BQcy3r7URymMAA",
+          "aspectRatio": 0.6677,
+          "category": "portraits",
+          "projectSlug": "sunlight-portraits",
+          "projectTitle": "日常肖像與自然光"
+        },
+        {
+          "id": "sunlight-portraits--02",
+          "src": "/gallery/projects/sunlight-portraits/02.webp",
+          "width": 2200,
+          "height": 2200,
+          "blurDataURL": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAADwBACdASoUABQAPt1mq1EopSOiqAgBEBuJYgDLLYv0aDEh0yzSkhrvThcd4F/bOsQA/sGurXWJ6uJiK1FlcyVOuBw2JAOlFkDdt7boz42UTZSCkD1AeBB5YMsFu1QdWltLo51JyUjMbadkCUrfACJJTrFJytkyKk+wGayI3RXye/mdGNMDokyYvSeeWEdqHoyuCLjp2srzgt8y2ZG08u4dsbgl+67ohJqsPy+yPUeJRuGcg74qRqAA",
+          "aspectRatio": 1,
+          "category": "portraits",
+          "projectSlug": "sunlight-portraits",
+          "projectTitle": "日常肖像與自然光"
+        },
+        {
+          "id": "sunlight-portraits--03",
+          "src": "/gallery/projects/sunlight-portraits/03.webp",
+          "width": 1467,
+          "height": 2200,
+          "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoNABQAPt1ep00opSOiMAgBEBuJZQC7ABtvm54tjMECnAAA/up9XjC0p5MnEGuBK2h+/DfSczumRqo90fptXwcDM9o3lZ6gVInsu3TQCGy93vUop2i3uklLmwOPdwG3Mbg9rS7fAW6wli7bBgaCKKmZvMAAAA==",
+          "aspectRatio": 0.6668,
+          "category": "portraits",
+          "projectSlug": "sunlight-portraits",
+          "projectTitle": "日常肖像與自然光"
+        }
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "id": "archive-events--nccu-adapter-01",
+      "src": "/gallery/archive/events/nccu-adapter-01.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAQBQCdASoUAA0APt1apkyopSOiMAgBEBuJbACdMoR3FyAev+LYJcEtDxKubBUMNZNwAP7o3AHnauZ1pkJrrt1VMEA7/m4lQksmXzfN8NxbuLlJVfWqezXAZGC6j+LmhASSL/twJLi9+keZ+xUDvvfvCKF9+VPd9mDPscYmbcYPBua8FwmuOTKjr1XMvsNUGVLG7rnfyXr29y+e5SJDzRFsjSbTg38xSPgAAA==",
+      "aspectRatio": 1.4997,
+      "category": "events"
+    },
+    {
+      "id": "archive-events--nccu-adapter-02",
+      "src": "/gallery/archive/events/nccu-adapter-02.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACdMoRwN6AATs48+eYb+iiM6gAA/oQLR4Egqwaz1LIlHzL/XmQWhzCwzkIXYEcIcgthsFpTI1+cBuK/+XhSfywvoSK6K6XzING1mAf5hqpqCRTSPdzeSK55xuq1oUzwYdop3excJ2PVr8qAsQYsuhK4MCeRyMxjIn1ffVPI9ABiF0rhtbA6BZmXWagA",
+      "aspectRatio": 1.4997,
+      "category": "events"
+    },
+    {
+      "id": "barbershop-documentary--01",
+      "src": "/gallery/projects/barbershop-documentary/01.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACdMoMlj0ZZlKgB/IMZ+KPQS+gAzi9/4ums6895zMvWt1DIybS0061tiP8Qv4FtDxmbmxx+VNyOSdu4KOawEVCKx0jzH3y95UYVDhROJouh/3H7U3ul5ab068Hko48ORHr8k9EUqUb5PgZdWdfdSi3RPbBpYVidFumPIsu8JVtYYtegAA==",
+      "aspectRatio": 1.4997,
+      "category": "portraits",
+      "projectSlug": "barbershop-documentary",
+      "projectTitle": "理髮廳的午後"
+    },
+    {
+      "id": "barbershop-documentary--03",
+      "src": "/gallery/projects/barbershop-documentary/03.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoUAA0APt1apkyopSOiMAgBEBuJaACdMoArQDmFFU9X9Pcetv//KgDAAPffSSGH8l49eojc6hWqszMkkFCeNJMqLljYE9ceongBmMiVIUeVRMspj2PLnx6IH7AKyiKH6mf11QxkjM7dNc+T3TPaClRT/mmhtOadAFg//Pn8tFpXPIRgWDD4RQo6cMjl94u0Lfv81/jFCsq28qC/rEzW+vAA",
+      "aspectRatio": 1.4997,
+      "category": "portraits",
+      "projectSlug": "barbershop-documentary",
+      "projectTitle": "理髮廳的午後"
+    },
+    {
+      "id": "barbershop-documentary--05",
+      "src": "/gallery/projects/barbershop-documentary/05.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJQAqIW4J3KQCDHQ3PSkQy2Rv+eADiMqBpNBovJmRZt5SE4J9NbrCfDQAHHJ24HORsRg0+shdcLBXuhe5xx9FuCxgkElHaF8H936n2nwM1Q1mvSF+ROU2lVxKW4qItX29Z0wvvaje8wbVTv8dl+OH165vrCQ7AAAA=",
+      "aspectRatio": 1.4997,
+      "category": "portraits",
+      "projectSlug": "barbershop-documentary",
+      "projectTitle": "理髮廳的午後"
+    },
+    {
+      "id": "nccu-international-forum--01",
+      "src": "/gallery/projects/nccu-international-forum/01.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJZQCsAYxOrPdnYiAb/+I6DNAAAP7ICI6owykySJAwAFmi1VyqkADi7gFtNTySailMekZ58Vo2ANA+JZknhxfFQovT3GTTySUgtpYUuVRJ5WZv7AbUdm5j63wFDmZQ/BNWCVCCKKstTJ+hUAebcBkFOkCgAA==",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "nccu-international-forum",
+      "projectTitle": "政大國際交流紀實"
+    },
+    {
+      "id": "nccu-international-forum--04",
+      "src": "/gallery/projects/nccu-international-forum/04.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJZwDE2B6UNobYqBDMMD9eQAD9/p6mNXPCYMNNsPOMSp1pThnQ+Oh8AYjc6HNJ1KBBDTXcgKi4k+FLwyfD/EL3SY0b8tJ/uuiAKNswAAA=",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "nccu-international-forum",
+      "projectTitle": "政大國際交流紀實"
+    },
+    {
+      "id": "nccu-international-forum--10",
+      "src": "/gallery/projects/nccu-international-forum/10.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJZQCdIIjDCIwaxkHFNXsUxq4NQAD2nAd/z7gx/KoQca1r/pakZXUgBaTCKfVvX4TWg57Js0DqIVe2POXEG+6RTOKSx+EsplCBov7ifOh8LwkaZEkNWhzKT28PYpuoCJyiOU0NQO75exhMWsVrREpbXrTXX1rLm48wAA==",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "nccu-international-forum",
+      "projectTitle": "政大國際交流紀實"
+    },
+    {
+      "id": "tamsui-harbor-dusk--01",
+      "src": "/gallery/projects/tamsui-harbor-dusk/01.webp",
+      "width": 2200,
+      "height": 1469,
+      "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJYwDA7f/gOw/pO5Yj0cnDAAD+8NSD8pqRxvaVd9iUrPQqh9wpXLGb5vwGJ+pmlNI6k+EaGfEf/3oKA99q+ux14hVU/r96HncbHYjHKBtPGHpA2WAqhf6+7aMYLL3AAAA=",
+      "aspectRatio": 1.4976,
+      "category": "street",
+      "projectSlug": "tamsui-harbor-dusk",
+      "projectTitle": "河岸暮色與漁港"
+    },
+    {
+      "id": "tamsui-harbor-dusk--02",
+      "src": "/gallery/projects/tamsui-harbor-dusk/02.webp",
+      "width": 1469,
+      "height": 2200,
+      "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoNABQAPt1apkyopSOiMAgBEBuJYwCdIHACatW9GI2LLWAA+de/+Z90Hh4/HUBFxVuQ0upR5+QwS0TV9+HAjatoZHg1e8t6qmgAAA==",
+      "aspectRatio": 0.6677,
+      "category": "street",
+      "projectSlug": "tamsui-harbor-dusk",
+      "projectTitle": "河岸暮色與漁港"
+    },
+    {
+      "id": "sunlight-portraits--01",
+      "src": "/gallery/projects/sunlight-portraits/01.webp",
+      "width": 1469,
+      "height": 2200,
+      "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQAwCdASoNABQAPt1cpkyopSOiMAgBEBuJQBYdg3TkszFCy+ngAP7D+UEA+W4UbRqSreNTQnS3fPqe2KV4upl9otP1Mq/k6zcmYWScmRzuJfmvqyoYurFeny7Lae7uWonDdVSUPqxrUP4GvhJUBtjdI4BQcy3r7URymMAA",
+      "aspectRatio": 0.6677,
+      "category": "portraits",
+      "projectSlug": "sunlight-portraits",
+      "projectTitle": "日常肖像與自然光"
+    },
+    {
+      "id": "sunlight-portraits--03",
+      "src": "/gallery/projects/sunlight-portraits/03.webp",
+      "width": 1467,
+      "height": 2200,
+      "blurDataURL": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAwCdASoNABQAPt1ep00opSOiMAgBEBuJZQC7ABtvm54tjMECnAAA/up9XjC0p5MnEGuBK2h+/DfSczumRqo90fptXwcDM9o3lZ6gVInsu3TQCGy93vUop2i3uklLmwOPdwG3Mbg9rS7fAW6wli7bBgaCKKmZvMAAAA==",
+      "aspectRatio": 0.6668,
+      "category": "portraits",
+      "projectSlug": "sunlight-portraits",
+      "projectTitle": "日常肖像與自然光"
+    }
+  ]
+}
