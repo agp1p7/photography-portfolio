@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:30:43.204Z",
+  "generatedAt": "2026-12-09T12:21:23.900Z",
   "aboutPortrait": {
     "id": "about-portrait",
     "src": "/gallery/about/photographer.webp",
@@ -89,14 +89,137 @@
       ]
     },
     {
+      "slug": "nccu-sports-day",
+      "title": "校慶運動會紀實",
+      "subtitle": "NCCU Sports Day Action",
+      "category": "events",
+      "year": "2026",
+      "featuredOnHome": true,
+      "order": 2,
+      "homeLayout": "editorial-left",
+      "cover": {
+        "id": "nccu-sports-day--01",
+        "src": "/gallery/projects/nccu-sports-day/01.webp",
+        "width": 2200,
+        "height": 1467,
+        "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBYhiYwXggave4CcgQUxQAD+26IvhG7OJbhGfZHi/2pPo7/ZfgI+RmBOOx+qmS5/wymDtXRRqWpfQtqVuwjoMXlAfpOcwDJFO8IqijLTJ0MDgfep9A6c5daamQnGoSBhH6LLueHpra5UduFqx+c0ri6V4iyTpKJJeOONzGlKixCyfun3+hvScAA=",
+        "aspectRatio": 1.4997,
+        "category": "events",
+        "projectSlug": "nccu-sports-day",
+        "projectTitle": "校慶運動會紀實"
+      },
+      "images": [
+        {
+          "id": "nccu-sports-day--01",
+          "src": "/gallery/projects/nccu-sports-day/01.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBYhiYwXggave4CcgQUxQAD+26IvhG7OJbhGfZHi/2pPo7/ZfgI+RmBOOx+qmS5/wymDtXRRqWpfQtqVuwjoMXlAfpOcwDJFO8IqijLTJ0MDgfep9A6c5daamQnGoSBhH6LLueHpra5UduFqx+c0ri6V4iyTpKJJeOONzGlKixCyfun3+hvScAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-sports-day",
+          "projectTitle": "校慶運動會紀實"
+        },
+        {
+          "id": "nccu-sports-day--02",
+          "src": "/gallery/projects/nccu-sports-day/02.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoUAA0APt1apkyopSOiMAgBEBuJagC7GuAD0MocpI0Ed3raawellAAA/tJW424FtbYd/lIYIfD18edLTJWpejmiyA55gruO1hOe2+J0QMKo7kGZTpuPGRO409TuBqAOWbfLalX4NHYp44R7A8qznShCMpCWGe9Y/J5aTtteYXUf9EdvXep9XS4C7bYlCbouaMYADvQ8XHRS4wpDryltQAAA",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-sports-day",
+          "projectTitle": "校慶運動會紀實"
+        },
+        {
+          "id": "nccu-sports-day--03",
+          "src": "/gallery/projects/nccu-sports-day/03.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJZAC1CIjguhl2jUaLkTzw2WvU4AD+8Z0oJ6ivvTPtIAWW/S6b9OmzFzDnUfDuk2RSd0D1gVyPpmW9bj9mpQAN2wChVPxp2jtYwpWuz4YDFFNqi6S3ewAJIEgl+XHssADMDD5+dCOlDf4pAZ0/r3upDlIZ/Bvrrh0OEYJS12Ebyg2AAAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "nccu-sports-day",
+          "projectTitle": "校慶運動會紀實"
+        }
+      ]
+    },
+    {
+      "slug": "ban-doh-together",
+      "title": "辦桌文化體驗紀實",
+      "subtitle": "2026 Ban-Doh Together",
+      "category": "events",
+      "year": "2026",
+      "featuredOnHome": true,
+      "order": 3,
+      "homeLayout": "editorial-right",
+      "cover": {
+        "id": "ban-doh-together--01",
+        "src": "/gallery/projects/ban-doh-together/01.webp",
+        "width": 2200,
+        "height": 1467,
+        "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACxG175WAZXdSVvyz7UwRYAAP70bYGJNr4GXSNJ0ND+rWdqav0xbYhj+kXN3DIAM7pdqBJ8f+BB1kjNgCC1Rj5srD/8ef42vqakGbj13hU2Oo2krku9IVFY/Q+683b/E4Ezk1Xfr/9CFXEUdGix9+uZef8AApBnYr81wsD9B+/fs1h298Xns+AAAA==",
+        "aspectRatio": 1.4997,
+        "category": "events",
+        "projectSlug": "ban-doh-together",
+        "projectTitle": "辦桌文化體驗紀實"
+      },
+      "images": [
+        {
+          "id": "ban-doh-together--01",
+          "src": "/gallery/projects/ban-doh-together/01.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACxG175WAZXdSVvyz7UwRYAAP70bYGJNr4GXSNJ0ND+rWdqav0xbYhj+kXN3DIAM7pdqBJ8f+BB1kjNgCC1Rj5srD/8ef42vqakGbj13hU2Oo2krku9IVFY/Q+683b/E4Ezk1Xfr/9CFXEUdGix9+uZef8AApBnYr81wsD9B+/fs1h298Xns+AAAA==",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "ban-doh-together",
+          "projectTitle": "辦桌文化體驗紀實"
+        },
+        {
+          "id": "ban-doh-together--02",
+          "src": "/gallery/projects/ban-doh-together/02.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJQBdgO4Fv4Jygl2gaVGzT7GS/AAD4YznLahe4J6slbfy4IaptlplLg79Ux3s1o43Adx1AEYreU/cmrrT1E/jQdL1w9I0b/gC5Fu5dnUnMynCKixQ56jZKNrB3fH6DCOvR5FPHl/WKLIlD+Kud7Nay5bsqJjG+aIPePCVDiu664BfU58vj/YBAAAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "ban-doh-together",
+          "projectTitle": "辦桌文化體驗紀實"
+        },
+        {
+          "id": "ban-doh-together--03",
+          "src": "/gallery/projects/ban-doh-together/03.webp",
+          "width": 1467,
+          "height": 2200,
+          "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoNABQAPt1apkyopSOiMAgBEBuJYwDA3YyK5YbR/igFUoGAAM3mEI//a0uTFMeGmGdSHbcOA8b6mGQwtqQZDhtPpSP/SEWfmhUV1VRtZupsTM+IidLKc7mf0ggFaoDN7JQF3MQaa83OLEKl9t8iRqml6ZkGZxqeerwOVmD/OvX82NPtRiVwkLC1fdAAAA==",
+          "aspectRatio": 0.6668,
+          "category": "events",
+          "projectSlug": "ban-doh-together",
+          "projectTitle": "辦桌文化體驗紀實"
+        },
+        {
+          "id": "ban-doh-together--04",
+          "src": "/gallery/projects/ban-doh-together/04.webp",
+          "width": 2200,
+          "height": 1467,
+          "blurDataURL": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwAwCdASoUAA0APt1apkyopSOiMAgBEBuJQBadMXIReiGI8EjquADgNgZwuob677pbHpeyOfLGgNELu9H9M0flSl5LUUQjcX0KQLctfcRkwcN2bJeLgxsEv3C/BB9M0W7Ba6xo+EhdukllaGJgUR31z1dBuJ2KrwRx7GEc8YnNqusgNVg/Xswnk7bxLY/stZgajpBj6gFyFXuEAAA=",
+          "aspectRatio": 1.4997,
+          "category": "events",
+          "projectSlug": "ban-doh-together",
+          "projectTitle": "辦桌文化體驗紀實"
+        }
+      ]
+    },
+    {
       "slug": "nccu-international-forum",
       "title": "政大國際交流紀實",
       "subtitle": "NCCU International Forum",
       "category": "events",
       "year": "2026",
       "featuredOnHome": true,
-      "order": 2,
-      "homeLayout": "editorial-left",
+      "order": 4,
+      "homeLayout": "compact",
       "cover": {
         "id": "nccu-international-forum--01",
         "src": "/gallery/projects/nccu-international-forum/01.webp",
@@ -306,6 +429,61 @@
       "category": "events",
       "projectSlug": "nccu-international-forum",
       "projectTitle": "政大國際交流紀實"
+    },
+    {
+      "id": "nccu-sports-day--01",
+      "src": "/gallery/projects/nccu-sports-day/01.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBYhiYwXggave4CcgQUxQAD+26IvhG7OJbhGfZHi/2pPo7/ZfgI+RmBOOx+qmS5/wymDtXRRqWpfQtqVuwjoMXlAfpOcwDJFO8IqijLTJ0MDgfep9A6c5daamQnGoSBhH6LLueHpra5UduFqx+c0ri6V4iyTpKJJeOONzGlKixCyfun3+hvScAA=",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "nccu-sports-day",
+      "projectTitle": "校慶運動會紀實"
+    },
+    {
+      "id": "nccu-sports-day--02",
+      "src": "/gallery/projects/nccu-sports-day/02.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoUAA0APt1apkyopSOiMAgBEBuJagC7GuAD0MocpI0Ed3raawellAAA/tJW424FtbYd/lIYIfD18edLTJWpejmiyA55gruO1hOe2+J0QMKo7kGZTpuPGRO409TuBqAOWbfLalX4NHYp44R7A8qznShCMpCWGe9Y/J5aTtteYXUf9EdvXep9XS4C7bYlCbouaMYADvQ8XHRS4wpDryltQAAA",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "nccu-sports-day",
+      "projectTitle": "校慶運動會紀實"
+    },
+    {
+      "id": "ban-doh-together--01",
+      "src": "/gallery/projects/ban-doh-together/01.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJbACxG175WAZXdSVvyz7UwRYAAP70bYGJNr4GXSNJ0ND+rWdqav0xbYhj+kXN3DIAM7pdqBJ8f+BB1kjNgCC1Rj5srD/8ef42vqakGbj13hU2Oo2krku9IVFY/Q+683b/E4Ezk1Xfr/9CFXEUdGix9+uZef8AApBnYr81wsD9B+/fs1h298Xns+AAAA==",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "ban-doh-together",
+      "projectTitle": "辦桌文化體驗紀實"
+    },
+    {
+      "id": "ban-doh-together--02",
+      "src": "/gallery/projects/ban-doh-together/02.webp",
+      "width": 2200,
+      "height": 1467,
+      "blurDataURL": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoUAA0APt1apkyopSOiMAgBEBuJQBdgO4Fv4Jygl2gaVGzT7GS/AAD4YznLahe4J6slbfy4IaptlplLg79Ux3s1o43Adx1AEYreU/cmrrT1E/jQdL1w9I0b/gC5Fu5dnUnMynCKixQ56jZKNrB3fH6DCOvR5FPHl/WKLIlD+Kud7Nay5bsqJjG+aIPePCVDiu664BfU58vj/YBAAAA=",
+      "aspectRatio": 1.4997,
+      "category": "events",
+      "projectSlug": "ban-doh-together",
+      "projectTitle": "辦桌文化體驗紀實"
+    },
+    {
+      "id": "ban-doh-together--03",
+      "src": "/gallery/projects/ban-doh-together/03.webp",
+      "width": 1467,
+      "height": 2200,
+      "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoNABQAPt1apkyopSOiMAgBEBuJYwDA3YyK5YbR/igFUoGAAM3mEI//a0uTFMeGmGdSHbcOA8b6mGQwtqQZDhtPpSP/SEWfmhUV1VRtZupsTM+IidLKc7mf0ggFaoDN7JQF3MQaa83OLEKl9t8iRqml6ZkGZxqeerwOVmD/OvX82NPtRiVwkLC1fdAAAA==",
+      "aspectRatio": 0.6668,
+      "category": "events",
+      "projectSlug": "ban-doh-together",
+      "projectTitle": "辦桌文化體驗紀實"
     }
   ]
 }
